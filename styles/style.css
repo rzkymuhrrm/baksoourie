@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poor+Story&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #000000;
+    --secondBlack: #515151;
+}
+
+body {
+    font-family: "Poor Story", system-ui;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+    justify-content: space-between;
+    /* background-color: salmon; */
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+nav {
+    margin: 30px 50px;
+}
+
+nav a {
+    color: var(--black);
+    text-decoration: underline;
+    margin-right: 15px;
+}
+
+main {
+    text-align: center;
+    color: var(--black);
+    margin: 30px 50px;
+    margin-top: -50px;
+}
+
+main button {
+    color: var(--secondBlack);
+    border-radius: 45px;
+    border: solid 1px var(--black);
+    padding: 8px 20px;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.4);
+    transition: all ease-in 0.1s;
+}
+
+main button:hover {
+    transition: all ease-in 0.1s;
+    background-color: #000000;
+    color: white;
+}
+
+main p {
+    color: var(--secondBlack);
+}
+
+#bg {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+    opacity: 0.2;
+    z-index: -2;
+}
+
+#float-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    /* margin-bottom: 20px; */
+}
+
+.mb {
+    display: none;
+}
