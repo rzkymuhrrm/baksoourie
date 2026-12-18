@@ -14,12 +14,18 @@
 
     nav {
         text-align: center;
-        font-size: 12px;
+        font-size: 20px;
         margin: 30px 25px;
         margin-bottom: -20px;
     }
 
     main {
+        font-size: 40px;
         margin: 30px 25px;
+    }
+
+    body main button {
+        font-size: 25px;
+        padding: 12px 26px;
     }
 }
